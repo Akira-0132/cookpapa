@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout 10 curl -s http://localhost:3000/api/system/status)",
+      "Bash(pkill:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(curl:*)",
+      "Bash(npm run seed:*)",
+      "Bash(timeout:*)",
+      "Bash(node:*)",
+      "Read(/c:\\Users\\exrwk\\OneDrive\\Pictures\\Screenpresso/**)",
+      "Bash(del cookpapa.dev.db)",
+      "Bash(grep:*)",
+      "Bash(npx tsc:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
